@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Sumina Chai / Glamour Touch Beauty Studio
 
 A Node.js + MySQL beauty-shop and studio booking website with an admin dashboard.
