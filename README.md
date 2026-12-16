@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sumina Chai / Glamour Touch Beauty Studio
 
 A Node.js + MySQL beauty-shop and studio booking website with an admin dashboard.
@@ -38,3 +39,6 @@ The first successful login request creates this default account only if the `adm
 - The photo URLs are remote Unsplash placeholders; replace them with your own licensed photos for production.
 - Existing admin passwords created by the old PHP version (`$2y$` bcrypt hashes) keep working.
 - Sessions are kept in memory, so a server restart logs admins out. Use a session store (e.g. `express-mysql-session`) if that matters.
+=======
+# Beauty-parlour-cosmetics-website
+>>>>>>> 329476357ce6f607f6de9d3f6f93d2649d5f9900
