@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | Glamour Touch</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div class="gridbg"></div>
+<div class="shell">
+
+  <aside class="side">
+    <div class="logo grad" id="brand">Glamour Touch</div>
+    <a data-v="home" class="on"><span>📊 Dashboard</span></a>
+    <a data-v="products"><span>🛍️ Products</span></a>
+    <a data-v="services"><span>💆 Services</span></a>
+    <a data-v="gallery"><span>🖼️ Gallery</span></a>
+    <a data-v="bookings"><span>📅 Bookings</span><em class="dot" id="bkDot"></em></a>
+    <a data-v="reviews"><span>⭐ Reviews</span><em class="dot" id="revDot"></em></a>
+    <a data-v="messages"><span>💬 Messages</span><em class="dot" id="msgDot"></em></a>
+    <a data-v="settings"><span>⚙️ Site Settings</span></a>
+    <a href="index.html" target="_blank"><span>🌐 View Website</span></a>
+    <a id="logout" class="out"><span>🚪 Logout</span></a>
+  </aside>
+
+  <main class="main">
+    <div class="top"><h2 id="vt" class="grad">Dashboard</h2><span id="today" style="color:var(--mut);font-size:.85rem"></span></div>
+
+    <!-- DASHBOARD -->
+    <div class="view" id="v-home">
+      <div class="kpis" id="kpis"></div>
+      <div class="panels">
+        <div class="glass"><h3>Upcoming bookings (next 7 days)</h3><div class="bars" id="bars"></div></div>
+        <div class="glass"><h3>Products by category</h3><div id="cats"></div></div>
+      </div>
+      <div class="glass scroll">
+        <h3 style="margin-bottom:12px">Latest bookings</h3>
+        <table><thead><tr><th>Name</th><th>Phone</th><th>Service</th><th>Date</th><th>Status</th></tr></thead><tbody id="recent"></tbody></table>
+      </div>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="view" id="v-products" style="display:none">
+      <div class="glass" style="margin-bottom:24px">
+        <h3 id="pFormTitle" style="margin-bottom:16px">➕ Add New Product</h3>
+        <input type="hidden" id="pId">
+        <div class="fgrid">
+          <div><label>Product name</label><input id="pName"></div>
+          <div><label>Category (type new or pick)</label><input id="pCat" list="catList"><datalist id="catList"><option>Skincare</option><option>Makeup</option><option>Haircare</option><option>Fragrance</option><option>Nails</option></datalist></div>
+          <div><label>Price (Rs.)</label><input id="pPrice" type="number" step="0.01"></div>
+          <div><label>Old price (optional, shows discount)</label><input id="pOld" type="number" step="0.01"></div>
+          <div><label>Stock</label><input id="pStock" type="number" value="10"></div>
+          <div><label>Image (JPG/PNG/WEBP, max 3MB)</label><input id="pImg" type="file" accept="image/png,image/jpeg,image/webp"></div>
+        </div>
+        <label>Description</label><textarea id="pDesc" rows="2"></textarea>
+        <label class="chk"><input type="checkbox" id="pFeat"> ⭐ Featured product (shown first)</label>
+        <button class="btn" id="pSave">Save Product</button>
+        <button class="btn out" id="pCancel" style="display:none">Cancel edit</button>
+      </div>
+      <div class="glass scroll">
+        <table><thead><tr><th>Image</th><th>Name</th><th>Category</th><th>Price</th><th>Stock</th><th>Actions</th></tr></thead><tbody id="pTable"></tbody></table>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="view" id="v-services" style="display:none">
+      <div class="glass" style="margin-bottom:24px">
+        <h3 id="sFormTitle" style="margin-bottom:16px">➕ Add Studio Service</h3>
+        <input type="hidden" id="sId">
+        <div class="fgrid">
+          <div><label>Service name</label><input id="sName"></div>
+          <div><label>Icon (emoji)</label><input id="sIcon" placeholder="💅"></div>
+          <div><label>Type</label><input id="sType" list="sTypeList" placeholder="Hair Cutting"><datalist id="sTypeList"></datalist></div>
+          <div><label>Price (Rs.)</label><input id="sPrice" type="number" step="0.01"></div>
+        </div>
+        <button class="btn" id="sSave">Save Service</button>
+        <button class="btn out" id="sCancel" style="display:none">Cancel edit</button>
+      </div>
+      <div class="glass scroll">
+        <table><thead><tr><th>Icon</th><th>Name</th><th>Type</th><th>Price</th><th>Actions</th></tr></thead><tbody id="sTable"></tbody></table>
+      </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="view" id="v-gallery" style="display:none">
+      <div class="glass" style="margin-bottom:24px">
+        <h3 style="margin-bottom:16px">➕ Upload Gallery Photo</h3>
+        <div class="fgrid">
+          <div><label>Photo</label><input id="gImg" type="file" accept="image/png,image/jpeg,image/webp"></div>
+          <div><label>Caption (optional)</label><input id="gCap"></div>
+        </div>
+        <button class="btn" id="gSave">Upload</button>
+      </div>
+      <div class="gal" id="gList"></div>
+    </div>
+
+    <!-- BOOKINGS -->
+    <div class="view" id="v-bookings" style="display:none">
+      <div class="glass scroll">
+        <div style="margin-bottom:14px"><button class="btn sm out" id="bExport">⬇ Export CSV</button></div>
+        <div class="fgrid" style="max-width:520px">
+          <div><label>Filter by status</label>
+            <select id="bFilter"><option value="">All</option><option>pending</option><option>confirmed</option><option>done</option><option>cancelled</option></select></div>
+          <div><label>Search name / phone</label><input id="bSearch"></div>
+        </div>
+        <table><thead><tr><th>Name</th><th>Phone</th><th>Service</th><th>Appointment</th><th>Status</th><th></th></tr></thead><tbody id="bTable"></tbody></table>
+      </div>
+    </div>
+
+    <!-- REVIEWS -->
+    <div class="view" id="v-reviews" style="display:none"><div id="rList"></div></div>
+
+    <!-- MESSAGES -->
+    <div class="view" id="v-messages" style="display:none"><div id="mList"></div></div>
+
+    <!-- SETTINGS -->
+    <div class="view" id="v-settings" style="display:none">
+      <div id="setForm"></div>
+      <button class="btn" id="setSave">💾 Save Website Settings</button>
+      <div class="glass" style="margin-top:30px;max-width:520px">
+        <h3 style="margin-bottom:14px">🔐 Change Password</h3>
+        <label>Current password</label><input id="cpCur" type="password">
+        <label>New password (min 6 characters)</label><input id="cpNew" type="password">
+        <button class="btn" id="cpSave">Update Password</button>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Login | Glamour Touch</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body class="loginpage">
+<div class="gridbg"></div>
+<div class="glass lbox" id="box">
+  <div class="logo grad" style="font-size:1.8rem;text-align:center">Glamour Touch</div>
+  <p class="sub" style="margin:6px 0 26px">Admin Portal · Sign in to manage your studio</p>
+  <label>Username</label>
+  <input id="u" autocomplete="username" placeholder="admin">
+  <label>Password</label>
+  <div class="pw">
+    <input id="p" type="password" autocomplete="current-password" placeholder="••••••••">
+    <button type="button" id="eye">👁️</button>
+  </div>
+  <button class="btn" id="go" style="width:100%">Login →</button>
+  <p id="err"></p>
+  <p style="text-align:center;margin-top:18px"><a href="index.html" style="color:var(--b);font-size:.85rem;text-decoration:none">← Back to website</a></p>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+// API lives on the Node server (port 3000). If this page was opened another way (file://, XAMPP Apache :80,
+// VS Code Live Server :5500, ...) point at Node on the same host so the session cookie still works.
+const API = (() => {
+  if (location.protocol === "file:") return "http://localhost:3000/api.php";
+  if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.port !== "3000") return `http://${location.hostname}:3000/api.php`;
+  return "api.php";
+})();
+
+// Check current session
+fetch(API + "?action=me", {credentials:"include"})
+  .then(r=>r.json())
+  .then(d=>{if(d.admin) location.href="dashboard.html"})
+  .catch(()=>{});
+
+$("eye").onclick=()=>$("p").type=$("p").type==="password"?"text":"password";
+
+function fail(m){
+  $("err").textContent="❌ "+m;
+  $("go").textContent="Login →";
+  $("box").classList.remove("shake");
+  void $("box").offsetWidth;
+  $("box").classList.add("shake");
+}
+
+async function login(){
+  const username = $("u").value.trim();
+  const password = $("p").value;
+
+  if(!username || !password){
+    return fail("Please enter both username and password");
+  }
+
+  const f = new FormData();
+  f.append("username", username);
+  f.append("password", password);
+
+  $("go").textContent = "Signing in...";
+  $("err").textContent = "";
+
+  try {
+    const r = await fetch(API + "?action=login", {
+      method: "POST",
+      body: f,
+      credentials: "include"
+    });
+
+    const text = await r.text();
+    let d;
+    try {
+      d = JSON.parse(text);
+    } catch(e) {
+      return fail("Server Error (" + r.status + "): " + (text.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 150) || "Empty response"));
+    }
+
+    if (r.ok && d.ok) {
+      location.href = "dashboard.html";
+      return;
+    }
+
+    fail(d.error || "Login failed");
+  } catch(e) {
+    fail("Cannot reach the server. Run `npm start` in the project folder and open http://localhost:3000/login.html");
+  }
+}
+
+$("go").onclick = login;
+[$("u"),$("p")].forEach(i=>i.addEventListener("keydown",e=>{if(e.key==="Enter")login()}));
+</script>
+</body>
+</html>

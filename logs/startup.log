@@ -1,0 +1,333 @@
+﻿2026-11-02 14:03:37 sign-in check
+2026-11-02 14:03:37 MySQL already running on port 3306
+2026-11-02 14:03:37 Node already running on port 3000
+2026-11-02 19:44:04 sign-in check
+2026-11-02 19:44:04 starting MySQL
+2026-11-02 19:44:06 MySQL is ready
+2026-11-02 19:44:07 starting Node
+2026-11-02 19:44:11 Node is ready at http://localhost:3000
+2026-11-03 21:53:15 sign-in check
+2026-11-03 21:53:16 starting MySQL
+2026-11-03 21:56:42 MySQL did not become ready in 40 seconds
+2026-11-03 21:56:42 starting Node
+2026-11-03 21:57:17 Node did not become ready in 20 seconds
+2026-11-04 09:56:20 sign-in check
+2026-11-04 09:56:21 starting MySQL
+2026-11-04 09:56:24 MySQL is ready
+2026-11-04 09:56:25 starting Node
+2026-11-04 09:56:33 Node is ready at http://localhost:3000
+2026-11-04 18:52:39 sign-in check
+2026-11-04 18:52:40 starting MySQL
+2026-11-04 18:52:42 MySQL is ready
+2026-11-04 18:52:42 starting Node
+2026-11-04 18:52:49 Node is ready at http://localhost:3000
+2026-11-05 20:43:40 sign-in check
+2026-11-05 20:43:41 starting MySQL
+2026-11-05 20:43:42 MySQL is ready
+2026-11-05 20:43:43 starting Node
+2026-11-05 20:43:48 Node is ready at http://localhost:3000
+2026-11-06 20:10:38 sign-in check
+2026-11-06 20:10:38 starting MySQL
+2026-11-06 20:10:41 MySQL is ready
+2026-11-06 20:10:41 starting Node
+2026-11-06 20:10:51 Node is ready at http://localhost:3000
+2026-11-07 10:23:16 sign-in check
+2026-11-07 10:23:17 starting MySQL
+2026-11-07 10:23:19 MySQL is ready
+2026-11-07 10:23:19 starting Node
+2026-11-07 10:23:29 Node is ready at http://localhost:3000
+2026-11-07 20:45:27 sign-in check
+2026-11-07 20:45:28 starting MySQL
+2026-11-07 20:45:32 MySQL is ready
+2026-11-07 20:45:33 starting Node
+2026-11-07 20:45:43 Node is ready at http://localhost:3000
+2026-11-08 18:49:19 sign-in check
+2026-11-08 18:49:20 starting MySQL
+2026-11-08 18:49:22 MySQL is ready
+2026-11-08 18:49:23 starting Node
+2026-11-08 18:49:29 Node is ready at http://localhost:3000
+2026-11-09 11:22:53 sign-in check
+2026-11-09 11:22:54 starting MySQL
+2026-11-09 11:26:23 MySQL did not become ready in 40 seconds
+2026-11-09 11:26:24 starting Node
+2026-11-09 11:26:59 Node did not become ready in 20 seconds
+2026-11-09 19:30:16 sign-in check
+2026-11-09 19:30:17 starting MySQL
+2026-11-09 19:30:19 MySQL is ready
+2026-11-09 19:30:20 starting Node
+2026-11-09 19:30:25 Node is ready at http://localhost:3000
+2026-11-12 21:15:23 sign-in check
+2026-11-12 21:15:23 starting MySQL
+2026-11-12 21:15:26 MySQL is ready
+2026-11-12 21:15:27 starting Node
+2026-11-12 21:15:33 Node is ready at http://localhost:3000
+2026-11-13 12:08:29 sign-in check
+2026-11-13 12:08:30 starting MySQL
+2026-11-13 12:08:32 MySQL is ready
+2026-11-13 12:08:32 starting Node
+2026-11-13 12:08:37 Node is ready at http://localhost:3000
+2026-11-13 20:15:57 sign-in check
+2026-11-13 20:15:58 starting MySQL
+2026-11-13 20:16:00 MySQL is ready
+2026-11-13 20:16:00 starting Node
+2026-11-13 20:16:05 Node is ready at http://localhost:3000
+2026-11-14 11:45:43 sign-in check
+2026-11-14 11:45:43 starting MySQL
+2026-11-14 11:45:45 MySQL is ready
+2026-11-14 11:45:46 starting Node
+2026-11-14 11:45:50 Node is ready at http://localhost:3000
+2026-11-14 14:53:46 sign-in check
+2026-11-14 14:53:47 starting MySQL
+2026-11-14 14:53:49 MySQL is ready
+2026-11-14 14:53:49 starting Node
+2026-11-14 14:53:54 Node is ready at http://localhost:3000
+2026-11-15 13:44:54 sign-in check
+2026-11-15 13:44:55 starting MySQL
+2026-11-15 13:48:21 MySQL did not become ready in 40 seconds
+2026-11-15 13:48:21 starting Node
+2026-11-15 13:48:56 Node did not become ready in 20 seconds
+2026-11-15 19:45:34 sign-in check
+2026-11-15 19:45:35 starting MySQL
+2026-11-15 19:49:00 MySQL did not become ready in 40 seconds
+2026-11-15 19:49:00 starting Node
+2026-11-15 19:49:35 Node did not become ready in 20 seconds
+2026-11-15 23:23:19 sign-in check
+2026-11-15 23:23:20 starting MySQL
+2026-11-15 23:26:45 MySQL did not become ready in 40 seconds
+2026-11-15 23:26:46 starting Node
+2026-11-15 23:27:20 Node did not become ready in 20 seconds
+2026-11-16 09:48:19 sign-in check
+2026-11-16 09:48:20 starting MySQL
+2026-11-16 09:48:22 MySQL is ready
+2026-11-16 09:48:23 starting Node
+2026-11-16 09:48:29 Node is ready at http://localhost:3000
+2026-11-16 13:49:56 sign-in check
+2026-11-16 13:49:57 starting MySQL
+2026-11-16 13:49:59 MySQL is ready
+2026-11-16 13:50:00 starting Node
+2026-11-16 13:50:04 Node is ready at http://localhost:3000
+2026-11-17 13:45:55 sign-in check
+2026-11-17 13:45:56 starting MySQL
+2026-11-17 13:46:00 MySQL is ready
+2026-11-17 13:46:00 starting Node
+2026-11-17 13:46:19 Node is ready at http://localhost:3000
+2026-11-17 20:27:19 sign-in check
+2026-11-17 20:27:20 starting MySQL
+2026-11-17 20:27:21 MySQL is ready
+2026-11-17 20:27:22 starting Node
+2026-11-17 20:27:27 Node is ready at http://localhost:3000
+2026-11-18 12:41:37 sign-in check
+2026-11-18 12:41:38 starting MySQL
+2026-11-18 12:41:40 MySQL is ready
+2026-11-18 12:41:41 starting Node
+2026-11-18 12:41:47 Node is ready at http://localhost:3000
+2026-11-19 15:24:23 sign-in check
+2026-11-19 15:24:24 starting MySQL
+2026-11-19 15:24:25 MySQL is ready
+2026-11-19 15:24:26 starting Node
+2026-11-19 15:24:32 Node is ready at http://localhost:3000
+2026-11-19 18:05:11 sign-in check
+2026-11-19 18:05:12 starting MySQL
+2026-11-19 18:05:15 MySQL is ready
+2026-11-19 18:05:15 starting Node
+2026-11-19 18:05:25 Node is ready at http://localhost:3000
+2026-11-20 18:39:50 sign-in check
+2026-11-20 18:39:51 starting MySQL
+2026-11-20 18:39:53 MySQL is ready
+2026-11-20 18:39:54 starting Node
+2026-11-20 18:40:01 Node is ready at http://localhost:3000
+2026-11-21 11:19:32 sign-in check
+2026-11-21 11:19:32 starting MySQL
+2026-11-21 11:19:34 MySQL is ready
+2026-11-21 11:19:35 starting Node
+2026-11-21 11:19:39 Node is ready at http://localhost:3000
+2026-11-21 18:15:03 sign-in check
+2026-11-21 18:15:04 starting MySQL
+2026-11-21 18:18:29 MySQL did not become ready in 40 seconds
+2026-11-21 18:18:29 starting Node
+2026-11-21 18:19:04 Node did not become ready in 20 seconds
+2026-11-22 14:24:59 sign-in check
+2026-11-22 14:25:00 starting MySQL
+2026-11-22 14:25:02 MySQL is ready
+2026-11-22 14:25:03 starting Node
+2026-11-22 14:25:07 Node is ready at http://localhost:3000
+2026-11-22 20:27:11 sign-in check
+2026-11-22 20:27:12 starting MySQL
+2026-11-22 20:30:48 MySQL did not become ready in 40 seconds
+2026-11-22 20:30:48 starting Node
+2026-11-22 20:31:23 Node did not become ready in 20 seconds
+2026-11-23 07:37:52 sign-in check
+2026-11-23 07:37:53 starting MySQL
+2026-11-23 07:41:31 MySQL did not become ready in 40 seconds
+2026-11-23 07:41:32 starting Node
+2026-11-23 07:42:06 Node did not become ready in 20 seconds
+2026-11-23 08:08:24 sign-in check
+2026-11-23 08:08:24 starting MySQL
+2026-11-23 08:11:46 MySQL did not become ready in 40 seconds
+2026-11-23 08:11:46 starting Node
+2026-11-23 08:12:21 Node did not become ready in 20 seconds
+2026-11-24 18:55:48 sign-in check
+2026-11-24 18:55:48 starting MySQL
+2026-11-24 18:59:22 MySQL did not become ready in 40 seconds
+2026-11-24 18:59:23 starting Node
+2026-11-24 18:59:57 Node did not become ready in 20 seconds
+2026-11-25 09:45:30 sign-in check
+2026-11-25 09:45:31 starting MySQL
+2026-11-25 09:48:55 MySQL did not become ready in 40 seconds
+2026-11-25 09:48:56 starting Node
+2026-11-25 09:49:30 Node did not become ready in 20 seconds
+2026-11-25 10:00:12 sign-in check
+2026-11-25 10:00:13 starting MySQL
+2026-11-25 10:03:35 MySQL did not become ready in 40 seconds
+2026-11-25 10:03:35 starting Node
+2026-11-25 10:04:10 Node did not become ready in 20 seconds
+2026-11-25 15:49:03 sign-in check
+2026-11-25 15:49:04 starting MySQL
+2026-11-25 15:52:25 MySQL did not become ready in 40 seconds
+2026-11-25 15:52:26 starting Node
+2026-11-25 15:53:00 Node did not become ready in 20 seconds
+2026-11-25 20:23:22 sign-in check
+2026-11-25 20:23:22 starting MySQL
+2026-11-25 20:26:51 MySQL did not become ready in 40 seconds
+2026-11-25 20:26:51 starting Node
+2026-11-25 20:27:26 Node did not become ready in 20 seconds
+2026-11-26 07:31:47 sign-in check
+2026-11-26 07:31:48 starting MySQL
+2026-11-26 07:35:10 MySQL did not become ready in 40 seconds
+2026-11-26 07:35:10 starting Node
+2026-11-26 07:35:45 Node did not become ready in 20 seconds
+2026-11-26 16:06:38 sign-in check
+2026-11-26 16:06:39 starting MySQL
+2026-11-26 16:10:00 MySQL did not become ready in 40 seconds
+2026-11-26 16:10:01 starting Node
+2026-11-26 16:10:36 Node did not become ready in 20 seconds
+2026-11-27 14:15:29 sign-in check
+2026-11-27 14:15:30 starting MySQL
+2026-11-27 14:18:57 MySQL did not become ready in 40 seconds
+2026-11-27 14:18:58 starting Node
+2026-11-27 14:19:32 Node did not become ready in 20 seconds
+2026-11-27 19:03:14 sign-in check
+2026-11-27 19:03:15 starting MySQL
+2026-11-27 19:06:47 MySQL did not become ready in 40 seconds
+2026-11-27 19:06:48 starting Node
+2026-11-27 19:07:22 Node did not become ready in 20 seconds
+2026-11-28 12:51:40 sign-in check
+2026-11-28 12:51:41 starting MySQL
+2026-11-28 12:55:06 MySQL did not become ready in 40 seconds
+2026-11-28 12:55:07 starting Node
+2026-11-28 12:55:41 Node did not become ready in 20 seconds
+2026-11-29 01:05:35 sign-in check
+2026-11-29 01:05:36 starting MySQL
+2026-11-29 15:57:00 sign-in check
+2026-11-29 15:57:01 starting MySQL
+2026-11-29 16:00:25 MySQL did not become ready in 40 seconds
+2026-11-29 16:00:26 starting Node
+2026-11-29 16:01:01 Node did not become ready in 20 seconds
+2026-11-30 07:42:05 sign-in check
+2026-11-30 07:42:05 starting MySQL
+2026-11-30 07:45:28 MySQL did not become ready in 40 seconds
+2026-11-30 07:45:28 starting Node
+2026-11-30 07:46:03 Node did not become ready in 20 seconds
+2026-11-30 09:27:26 sign-in check
+2026-11-30 09:27:27 starting MySQL
+2026-11-30 09:30:51 MySQL did not become ready in 40 seconds
+2026-11-30 09:30:51 starting Node
+2026-11-30 09:31:26 Node did not become ready in 20 seconds
+2026-11-30 20:13:48 sign-in check
+2026-11-30 20:13:49 starting MySQL
+2026-11-30 20:17:11 MySQL did not become ready in 40 seconds
+2026-11-30 20:17:12 starting Node
+2026-11-30 20:17:46 Node did not become ready in 20 seconds
+2026-12-02 12:49:31 sign-in check
+2026-12-02 12:49:32 starting MySQL
+2026-12-02 12:52:59 MySQL did not become ready in 40 seconds
+2026-12-02 12:53:00 starting Node
+2026-12-02 12:53:34 Node did not become ready in 20 seconds
+2026-12-02 19:27:09 sign-in check
+2026-12-02 19:27:09 starting MySQL
+2026-12-03 07:24:04 sign-in check
+2026-12-03 07:24:05 starting MySQL
+2026-12-03 20:02:10 sign-in check
+2026-12-03 20:02:10 starting MySQL
+2026-12-03 20:05:32 MySQL did not become ready in 40 seconds
+2026-12-03 20:05:33 starting Node
+2026-12-03 20:06:08 Node did not become ready in 20 seconds
+2026-12-10 20:11:30 sign-in check
+2026-12-10 20:11:30 starting MySQL
+2026-12-10 20:14:53 MySQL did not become ready in 40 seconds
+2026-12-10 20:14:54 starting Node
+2026-12-10 20:15:28 Node did not become ready in 20 seconds
+2026-12-10 22:46:30 sign-in check
+2026-12-10 22:46:30 starting MySQL
+2026-12-10 22:49:52 MySQL did not become ready in 40 seconds
+2026-12-10 22:49:53 starting Node
+2026-12-10 22:50:27 Node did not become ready in 20 seconds
+2026-12-10 23:08:53 sign-in check
+2026-12-10 23:08:54 starting MySQL
+2026-12-10 23:12:15 MySQL did not become ready in 40 seconds
+2026-12-10 23:12:16 starting Node
+2026-12-10 23:12:51 Node did not become ready in 20 seconds
+2026-12-11 11:45:31 sign-in check
+2026-12-11 11:45:32 starting MySQL
+2026-12-11 11:48:57 MySQL did not become ready in 40 seconds
+2026-12-11 11:48:57 starting Node
+2026-12-11 11:49:32 Node did not become ready in 20 seconds
+2026-12-11 12:17:07 sign-in check
+2026-12-11 12:17:08 starting MySQL
+2026-12-11 12:22:18 sign-in check
+2026-12-11 12:22:19 starting MySQL
+2026-12-11 12:25:41 MySQL did not become ready in 40 seconds
+2026-12-11 12:25:41 starting Node
+2026-12-11 12:26:16 Node did not become ready in 20 seconds
+2026-12-11 19:23:58 sign-in check
+2026-12-11 19:23:59 starting MySQL
+2026-12-11 19:27:20 MySQL did not become ready in 40 seconds
+2026-12-11 19:27:20 starting Node
+2026-12-11 19:27:55 Node did not become ready in 20 seconds
+2026-12-12 20:33:09 sign-in check
+2026-12-12 20:33:10 starting MySQL
+2026-12-13 13:37:32 sign-in check
+2026-12-13 13:37:33 starting MySQL
+2026-12-13 13:41:03 MySQL did not become ready in 40 seconds
+2026-12-13 13:41:04 starting Node
+2026-12-13 13:41:38 Node did not become ready in 20 seconds
+2026-12-13 17:19:55 sign-in check
+2026-12-13 17:19:55 starting MySQL
+2026-12-13 17:23:17 MySQL did not become ready in 40 seconds
+2026-12-13 17:23:18 starting Node
+2026-12-13 17:23:52 Node did not become ready in 20 seconds
+2026-12-13 19:57:05 sign-in check
+2026-12-13 19:57:05 starting MySQL
+2026-12-13 20:00:34 MySQL did not become ready in 40 seconds
+2026-12-13 20:00:35 starting Node
+2026-12-13 20:01:09 Node did not become ready in 20 seconds
+2026-12-14 07:33:07 sign-in check
+2026-12-14 07:33:07 starting MySQL
+2026-12-14 07:36:36 MySQL did not become ready in 40 seconds
+2026-12-14 07:36:37 starting Node
+2026-12-14 07:37:11 Node did not become ready in 20 seconds
+2026-12-14 11:38:46 sign-in check
+2026-12-14 11:38:47 starting MySQL
+2026-12-14 11:42:08 MySQL did not become ready in 40 seconds
+2026-12-14 11:42:09 starting Node
+2026-12-14 11:42:43 Node did not become ready in 20 seconds
+2026-12-14 20:47:23 sign-in check
+2026-12-14 20:47:24 starting MySQL
+2026-12-14 20:50:54 MySQL did not become ready in 40 seconds
+2026-12-14 20:50:55 starting Node
+2026-12-14 20:51:29 Node did not become ready in 20 seconds
+2026-12-15 16:53:52 sign-in check
+2026-12-15 16:53:53 starting MySQL
+2026-12-15 16:57:29 MySQL did not become ready in 40 seconds
+2026-12-15 16:57:30 starting Node
+2026-12-15 16:58:04 Node did not become ready in 20 seconds
+2026-12-15 20:16:35 sign-in check
+2026-12-15 20:16:35 starting MySQL
+2026-12-15 20:19:57 MySQL did not become ready in 40 seconds
+2026-12-15 20:19:57 starting Node
+2026-12-15 20:20:32 Node did not become ready in 20 seconds
+2026-12-16 07:34:54 sign-in check
+2026-12-16 07:34:55 starting MySQL
+2026-12-16 07:38:25 MySQL did not become ready in 40 seconds
+2026-12-16 07:38:25 starting Node
+2026-12-16 07:39:00 Node did not become ready in 20 seconds
